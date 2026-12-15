@@ -1,0 +1,92 @@
+[
+  {
+    "ma_thong_bao": "TB-001-0D1C",
+    "ma_sv": "1",
+    "ma_mon": "1",
+    "so_tin_chi": 1
+  },
+  {
+    "ma_thong_bao": "TB-002-4454",
+    "ma_sv": "SV001",
+    "ma_mon": "KTPM01",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-003-F275",
+    "ma_sv": "SV001",
+    "ma_mon": "KTPM01",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-004-7EC4",
+    "ma_sv": "SV001",
+    "ma_mon": "KTPM01",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-005-D586",
+    "ma_sv": "SV001",
+    "ma_mon": "CSDL02",
+    "so_tin_chi": 4
+  },
+  {
+    "ma_thong_bao": "TB-006-1B48",
+    "ma_sv": "SV001",
+    "ma_mon": "MMT03",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-007-99DA",
+    "ma_sv": "SV001",
+    "ma_mon": "CTDL04",
+    "so_tin_chi": 4
+  },
+  {
+    "ma_thong_bao": "TB-008-7EFB",
+    "ma_sv": "SV001",
+    "ma_mon": "TTNT05",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-009-3161",
+    "ma_sv": "SV001",
+    "ma_mon": "KTPM01",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-010-999E",
+    "ma_sv": "SV001",
+    "ma_mon": "CSDL02",
+    "so_tin_chi": 4
+  },
+  {
+    "ma_thong_bao": "TB-011-08DC",
+    "ma_sv": "SV001",
+    "ma_mon": "MMT03",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-012-DC48",
+    "ma_sv": "SV001",
+    "ma_mon": "CTDL04",
+    "so_tin_chi": 4
+  },
+  {
+    "ma_thong_bao": "TB-013-CDC6",
+    "ma_sv": "SV001",
+    "ma_mon": "TTNT05",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-014-C3B9",
+    "ma_sv": "SV001",
+    "ma_mon": "KTPM01",
+    "so_tin_chi": 3
+  },
+  {
+    "ma_thong_bao": "TB-015-C88E",
+    "ma_sv": "SV002",
+    "ma_mon": "KTPM01",
+    "so_tin_chi": 3
+  }
+]
