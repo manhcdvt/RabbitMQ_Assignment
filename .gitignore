@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+lich_su_thong_bao.json
+HUONG_DAN_CHAY.md
+*.docx
+~$*.docx
